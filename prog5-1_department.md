@@ -11,7 +11,7 @@ as objects, and provides a test class that creates
 3 professors and 2 secretaries, and then
 outputs the combined total of all of their salaries.
 
-Start by creating classes
+1. Start by creating classes
 
 ```
 Professor
