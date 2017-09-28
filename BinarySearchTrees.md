@@ -39,7 +39,8 @@ Extra Credit Labs :
     Black tree) class. Then use the `entrySet` method to get back a `Set` version of the `TreeMap` which
     you can Iterate over, and get ALL of the data. You can :
 
-        1. Count the number of nodes in the tree WHILE you are iterating. You should keep
+
+    	1. Count the number of nodes in the tree WHILE you are iterating. You should keep
 	track of it and then print it out to the screen. Do Not use the `size()` method for this.
 
 	2. Print out the data while you are iterating.
