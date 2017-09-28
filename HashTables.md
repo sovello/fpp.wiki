@@ -37,8 +37,9 @@ and phone number. Do this in a loop until the user signals to quit.
 
 Extra Credit Labs :
 1. Write some of your previous programs from above using standard
-`Java` classes, for example :
+`Java` classes, for example:
 
     a. Insert some names and phone numbers into a `HashMap` object.
     Then figure out how to iterate  over ALL of the data, and print all the names and phone numbers out to the screen.
+
     b. Try to do some more of the work above using a `HashMap` object.
