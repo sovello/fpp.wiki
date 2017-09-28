@@ -45,6 +45,7 @@ This will allow you to add new types of `Accounts` in the (hypothetical)
 future without having to add new instance variables
 to `Employee` (recall the Open-Closed Principle).
 
+```java
 //lab 4-2 code…
 public class Employee {
     private Account savingsAcct;
@@ -58,6 +59,7 @@ public class Employee {
     private ArrayList accounts;
     ...
 }
+```
 
 An `ArrayList` is a standard class in Java that allows collections of objects.
 More on this soon.
@@ -95,9 +97,9 @@ public double getBalance() {
     double interest = (0.25/100)*baseBalance;
     return baseBalance + interest;
 }
+```
 
 (One more improvement: 0.25 should be represented as a constant in `SavingsAccount`)
-
 
 7. The `getFormattedAccountInfo` method of `Employee`
 was implemented by checking whether each type of `Account`
@@ -169,15 +171,10 @@ RetirementAccount.java
 CheckingAccount.java
 Employee.java
 ```
-
-
 9. Write a method in the main class called  `totalOfAllBalances`
 which computes the sum of All the balances in the bank.
+
 Use polymorphism where appropriate.
-
-
-**********************************************************************
-
 
 10.  Change the accounts so that they are all in one ArrayList.
 
