@@ -24,69 +24,68 @@ Below, a class `Account` is defined, and the class `Employee`, as defined in the
 
 ```java
 class Account {
-public final static String CHECKING = "checking";
-public final static String SAVINGS = "savings";
-public final static String RETIREMENT = "retirement";
-private final static double DEFAULT_BALANCE = 0.0;
-private double balance;
-private String acctType;
-private Employee employee;
+    public final static String CHECKING = "checking";
+    public final static String SAVINGS = "savings";
+    public final static String RETIREMENT = "retirement";
+    private final static double DEFAULT_BALANCE = 0.0;
+    private double balance;
+    private String acctType;
+    private Employee employee;
 
-Account(Employee emp, String acctType, double balance){
-employee = emp;
-this.acctType =acctType;
-this.balance = balance;
-}
+    Account(Employee emp, String acctType, double balance){
+        employee = emp;
+        this.acctType =acctType;
+        this.balance = balance;
+    }
 
-Account(Employee emp, String acctType){
-this(emp,acctType,DEFAULT_BALANCE);
-}
-public String toString() {
-return "type = "+acctType+", balance = "+balance;
-}
-public void makeDeposit(double deposit) {
-//implement
-}
-public boolean makeWithdrawal(double amount) {
-//implement
-}
+    Account(Employee emp, String acctType){
+        this(emp,acctType,DEFAULT_BALANCE);
+    }
+    public String toString() {
+        return "type = "+acctType+", balance = "+balance;
+    }
+    public void makeDeposit(double deposit) {
+        //implement
+    }
+    public boolean makeWithdrawal(double amount) {
+        //implement
+    }
 }
 
 
 //same as the Employee class defined in the lecture
 class Employee {
-//constructor
-Employee(String aName, double aSalary, int aYear,
-         int aMonth, int aDay) 
-{name = aName;
-salary = aSalary;
-GregorianCalendar cal =
-new GregorianCalendar(aYear,aMonth-1,aDay);
-hireDay = cal.getTime();
-}
+    //constructor
+    Employee(String aName, double aSalary, int aYear, int aMonth, int aDay) {
+        name = aName;
+        salary = aSalary;
+        GregorianCalendar cal =
+        new GregorianCalendar(aYear,aMonth-1,aDay);
+        hireDay = cal.getTime();
+    }
 
-// instance methods
-public String getName() {
-return name;
-}
-public double getSalary() {
-return salary;
-}
+    // instance methods
+    public String getName() {
+        return name;
+    }
+    public double getSalary() {
+        return salary;
+    }
 
-//needs to be improved!!
-public Date getHireDay() {
-return hireDay;
-}
+    //needs to be improved!!
+    public Date getHireDay() {
+        return hireDay;
+    }
 
-public void raiseSalary(double byPercent) {
-double raise = salary * byPercent / 100;
-salary += raise;
-}
+    public void raiseSalary(double byPercent) {
+        double raise = salary * byPercent / 100;
+        salary += raise;
+    }
 
-//instance fields
-private String name;
-private double salary;
-private Date hireDay;
+    //instance fields
+    private String name;
+    private double salary;
+    private Date hireDay;
 }
 ```
 
