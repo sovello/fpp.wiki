@@ -12,7 +12,8 @@ public class Employee {
 	
     public Employee(String name, int yearOfHire, int monthOfHire, int dayOfHire){ 
         this.name = name;
-        GregorianCalendar cal = new GregorianCalendar(yearOfHire,monthOfHire-1,dayOfHire);
+        GregorianCalendar cal = new GregorianCalendar(yearOfHire,
+                                                        monthOfHire-1,dayOfHire);
 	hireDate = cal.getTime();
     }
 
@@ -114,36 +115,36 @@ What you need to do:
 For Phase I, you will need to fill in code in the classes `Main` and `Employee`
 (plan on using the `Account` class that you created in Lab 4-1). 
 
-    `Main`
+`Main`
 
-    If the user answers 'yes', you need to call the `getFormattedAccountInfo` method
-    in `Main`, and then display the return value to the console. You will
-    also need to implement the method `getFormattedAccountInfo`. This method will
-    call the `getFormattedAcctInfo` method of each of the `Employee` instances,
-    and then put those Strings together into a good format.
+If the user answers 'yes', you need to call the `getFormattedAccountInfo` method
+in `Main`, and then display the return value to the console. You will
+also need to implement the method `getFormattedAccountInfo`. This method will
+call the `getFormattedAcctInfo` method of each of the `Employee` instances,
+and then put those Strings together into a good format.
 
-    `Employee`
+`Employee`
 
-    * implement each of the `createNewXXX` methods by creating a new instance of
-    `Account` with the appropriate data, and storing the new instance in the appropriate instance variable in Employee
+* implement each of the `createNewXXX` methods by creating a new instance of
+`Account` with the appropriate data, and storing the new instance in the appropriate instance variable in Employee
 
-    * implement the `deposit()` method by calling the `makeDeposit()` method on the appropriate `Account` instance.
+* implement the `deposit()` method by calling the `makeDeposit()` method on the appropriate `Account` instance.
 
-    * implement the `withdraw()` method as follows: Call the appropriate
-    `makeWithdrawal` method on the appropriate `Account` instance and then
-    use the return value as the new return value for `withdraw()`.
+* implement the `withdraw()` method as follows: Call the appropriate
+`makeWithdrawal` method on the appropriate `Account` instance and then
+use the return value as the new return value for `withdraw()`.
 
-    * implement the `getFormattedAccountInfo()` by calling the `toString()`
-    method on each `Account` instance to provide its own formatted representation of
-    its own account type and balance. The `getFormattedAccountInfo` method
-    should then piece these 3 Strings together, and return the result.
+* implement the `getFormattedAccountInfo()` by calling the `toString()`
+method on each `Account` instance to provide its own formatted representation of
+its own account type and balance. The `getFormattedAccountInfo` method
+should then piece these 3 Strings together, and return the result.
 
-        Note: your `Account` class already has an implementation of `toString()`;
-        you may need to modify the implementation of this method in order to obtain the desired output format.
+Note: your `Account` class already has an implementation of `toString()`;
+you may need to modify the implementation of this method in order to obtain the desired output format.
 
-    * add “getter” methods for the name and `hireDate` fields.
+* add “getter” methods for the name and `hireDate` fields.
 
-    Here is the expected output of your program, in the console application (for Phase I):
+Here is the expected output of your program, in the console application (for Phase I):
 
     See a report of all account balances? (y/n) y
     ACCOUNT INFO FOR Jim Daley:
@@ -173,14 +174,14 @@ For Phase I, you will need to fill in code in the classes `Main` and `Employee`
 
 
 
-    **Class Diagram.** The following diagram – called a class diagram --
-    displays the instance fields and instance methods of classes `Main`,
-    `Employee`, and `Account` and shows the simple relationships between
-    these classes. The arrows indicate directions of "messages" from one
-    class to another; if a line has no arrow, it means that
-    "messages" can be passed in either direction.
-    _Notice that `Main` communicates only with `Employee`, not with `Account.`_
+**Class Diagram.** The following diagram – called a class diagram --
+displays the instance fields and instance methods of classes `Main`,
+`Employee`, and `Account` and shows the simple relationships between
+these classes. The arrows indicate directions of "messages" from one
+class to another; if a line has no arrow, it means that
+"messages" can be passed in either direction.
+_Notice that `Main` communicates only with `Employee`, not with `Account.`_
 
-    Note that multiplicities still need to be entered into the diagram.
+Note that multiplicities still need to be entered into the diagram.
 
-    _For `AccountType` you do Not have to use an ‘enum’.  You can handle this as we did before._
+_For `AccountType` you do Not have to use an ‘enum’.  You can handle this as we did before._
