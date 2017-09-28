@@ -37,13 +37,11 @@ Extra Credit Labs :
 
     a. Insert some nodes into a binary search tree using the `TreeMap` ( it implements a Red-
     Black tree) class. Then use the `entrySet` method to get back a `Set` version of the `TreeMap` which
-    you can Iterate over, and get ALL of the data. You can :
+    you can Iterate over, and get ALL of the data. You can:
 
+    1. Count the number of nodes in the tree WHILE you are iterating. You should keep track of it and then print it out to the screen. Do Not use the `size()` method for this.
 
-    	1. Count the number of nodes in the tree WHILE you are iterating. You should keep
-	track of it and then print it out to the screen. Do Not use the `size()` method for this.
-
-	2. Print out the data while you are iterating.
+    2. Print out the data while you are iterating.
 
 First look at the `TreeMap` and `TreeSet` class on the Oracle web site as always!
 
