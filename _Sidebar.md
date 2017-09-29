@@ -1,10 +1,10 @@
 1. [Home](../wiki)
 
 2. Fundamental Programming Structures
-    + [Prog4 1_Account](../wiki/Prog4-1_Account "Prog4-1_Account")
-    + [Prog4 2_Employee](../wiki/Prog4-2_Employee "Prog4-2_Employee")
-    + [prog4 3_string_list](../wiki/prog4-3_string_list "prog4-3_string_list")
-    + [prog4 4_figures](../wiki/prog4-4_figures "prog4-4_figures")
+    + [Programming Assignment 4-1](../wiki/Prog4-1_Account "Prog4-1_Account")
+    + [Programming Assignment 4-2](../wiki/Prog4-2_Employee "Prog4-2_Employee")
+    + [Programming Assignment 4-3](../wiki/prog4-3_string_list "prog4-3_string_list")
+    + [Programming Assignment 4-4](../wiki/prog4-4_figures "prog4-4_figures")
 
 3. Objects, Classes, Iheritance &amp; Polymorphism
     + [prog5 1_department](../wiki/prog5-1_department "prog5-1_department")
