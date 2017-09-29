@@ -2,7 +2,7 @@
 
 #### Programming Assignment 5-2
 
-1. Use the code in [ClosedCurve-5.2.zip](../blob/master/W1D5-Polymorphism/ClosedCurve-5.2.zip "Sample Code") as a starting point.
+1. Use the code in [ClosedCurve-5.2.zip](../../blob/master/W1D5-polymorphism/ClosedCurve-5.2.zip "Sample Code") as a starting point.
 
     Add a new class `Rectangle` having instance variables `width` and
     `length` of type `double`. `Rectangle` should inherit from `ClosedCurve`.
