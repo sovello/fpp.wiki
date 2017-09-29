@@ -12,7 +12,7 @@ into an empty tree:
 **Lab:**
 
 You can get the sample code by clicking the link to the file
-[MyBST.java](../../tree/master/W3D3-BinarySearchTree/MyBST.java "Sample Code")
+[MyBST.java](../tree/master/W3D3-BinarySearchTree/MyBST.java "Sample Code")
 
 In class MyBST write the following methods :
 
