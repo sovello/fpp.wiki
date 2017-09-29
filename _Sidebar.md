@@ -15,5 +15,5 @@
 4. Data Structures
     + [LinkedLists Assignment](../wiki/LinkedLists "LinkedLists")
     + [Stacks and Queues](../wiki/StacksAndQueues "StacksAndQueues")
-    + [Binary Search Trees](../wiki/BinarySearchTrees "StacksAndQueues")
-    + [Hash Tables](../wiki/HashTables "StacksAndQueues")
+    + [Binary Search Trees](../wiki/BinarySearchTrees "BinarySearchTrees")
+    + [Hash Tables](../wiki/HashTables "HashTables")
