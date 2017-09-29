@@ -43,6 +43,12 @@ Extra Credit Labs :
 
     2. Print out the data while you are iterating.
 
+2. Write a method `boolean allEven(Node root)` which takes in a node and returns `true` when all elements in the tree are even
+and `false` otherwise.
+
+3. Write a method `Integer findMinimum(Node root)` which takes in a node and
+returns the minimum integer in a binary search tree of ints.
+
 First look at the `TreeMap` and `TreeSet` class on the Oracle web site as always!
 
 Look at All of the methods that you can use, as well as the other documentation.
